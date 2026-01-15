@@ -4,7 +4,7 @@ import { google } from "googleapis";
 
 const API_KEY = "AIzaSyCHc9GW6GfR6qlt-gfUZxOklAJ1ZqQuC78";
 const VIDEO_ID = "SOjKf6bDVHo";
-const TOKEN_PATH = process.env.TOKEN_JSON || "token.json";
+const TOKEN_PATH = "token.json";
 
 // OAuth client
 const oAuth2Client = new google.auth.OAuth2();
