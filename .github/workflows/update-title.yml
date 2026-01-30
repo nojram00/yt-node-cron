@@ -19,6 +19,8 @@ jobs:
       
       - name: Update title
         env:
+          CLIENT_ID: ${{ secrets.CLIENT_ID }}
+          CLIENT_SECRET: ${{ secrets.CLIENT_SECRET }}
           TOKEN_JSON: ${{ secrets.YOUTUBE_TOKEN }}
         run: |
           echo "$TOKEN_JSON" > token.json

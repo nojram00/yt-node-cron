@@ -7,8 +7,11 @@ const VIDEO_ID = "SOjKf6bDVHo";
 const TOKEN_PATH = "token.json";
 
 // OAuth client
-const oAuth2Client = new google.auth.OAuth2();
-oAuth2Client.setCredentials(JSON.parse(fs.readFileSync(TOKEN_PATH)));
+const oAuth2Client = new google.auth.OAuth2(
+  process.env.CLIENT_ID,
+  process.env.CLIENT_SECRET
+);
+oAuth2Client.setCredentials(JSON.parse(process.env.TOKEN_JSON));
 
 const youtube = google.youtube({
   version: "v3",
